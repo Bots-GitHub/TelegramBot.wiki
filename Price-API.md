@@ -1,5 +1,3 @@
-Welcome to the TelegramBot wiki!
-
 Important API https://docs.sushipro.io/sushiswap/get_pair
 
 Example 1 : WBTC/WETH on ethereum https://api2.sushipro.io/?chainID=1&action=get_pair&pair=0xceff51756c56ceffca006cd410b03ffc46dd3a58
