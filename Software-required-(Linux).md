@@ -1,1 +1,2 @@
-sudo apt-get install oracle-java17-installer oracle-java17-set-default
+Java JDK - https://www.linuxcapable.com/how-to-install-java-17-lts-jdk-17-on-ubuntu-20-04/
+
