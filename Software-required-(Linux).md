@@ -1,0 +1,1 @@
+sudo apt-get install oracle-java17-installer oracle-java17-set-default
