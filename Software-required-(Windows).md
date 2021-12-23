@@ -7,6 +7,9 @@ Postman - https://www.postman.com/downloads/
 Filezilla - https://filezilla-project.org/
 
 on Ubuntu do the below
+
 sudo ufw allow 20/tcp
+
 sudo ufw allow 21/tcp
 
+sudo ufw allow 22/tcp
