@@ -1,1 +1,1 @@
- java - cp telegramPriceBot-1.0-SNAPSHOT-jar-with-dependencies.jar telegramPriceBot
+ nohup java - cp telegramPriceBot-1.0-SNAPSHOT-jar-with-dependencies.jar telegramPriceBot
